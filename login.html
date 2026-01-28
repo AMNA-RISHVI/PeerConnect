@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Select Role</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<nav class="navbar">
+  <span class="logo">SLTC PeerConnect+</span>
+
+  <div class="nav-actions">
+    <div class="notification">
+      🔔
+      <span class="badge" id="notifCount">2</span>
+
+      <div class="notif-dropdown" id="notifBox">
+        <p>📅 Peer session at 7:00 PM</p>
+        <p>🎓 Senior available for DBMS</p>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+</nav>
+
+
+<body>
+
+<div class="role-container">
+  <h2>Select Your Role</h2>
+
+  <div class="role-wrapper">
+    <div class="card role-card" onclick="selectRole('student')">
+      <h3>👤 First-Year Student</h3>
+      <p>Join discussions & ask seniors</p>
+    </div>
+
+    <div class="card role-card" onclick="selectRole('senior')">
+      <h3>🎓 Senior Student</h3>
+      <p>Guide juniors</p>
+    </div>
+  </div>
+</div>
+
+
+
+<script src="js/main.js"></script>
+</body>
+</html>

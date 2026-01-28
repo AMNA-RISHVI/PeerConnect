@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ask Seniors</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<script>
+  // role protection
+  if (localStorage.getItem("userRole") !== "student") {
+    window.location.href = "login.html";
+  }
+</script>
+
+<nav class="navbar">
+  <span class="logo">SLTC PeerConnect+</span>
+
+  <div class="nav-actions">
+    <div class="notification">
+      🔔
+      <span class="badge" id="notifCount">2</span>
+
+      <div class="notif-dropdown" id="notifBox">
+        <p>📅 Peer session at 7:00 PM</p>
+        <p>🎓 Senior available for DBMS</p>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+</nav>
+
+<div class="page">
+  <h2 class="center">❓ Ask Seniors</h2>
+
+  <div class="dashboard-cards">
+    <div class="card">
+      <h3>🎓 Senior A</h3>
+      <p>DBMS, Programming</p>
+      <button class="btn primary">Ask Doubt</button>
+    </div>
+
+    <div class="card">
+      <h3>🎓 Senior B</h3>
+      <p>Maths, SE</p>
+      <button class="btn primary">Ask Doubt</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

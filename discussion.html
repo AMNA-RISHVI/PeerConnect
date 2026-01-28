@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Peer Discussion</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<script>
+  if (localStorage.getItem("userRole") !== "student") {
+    window.location.href = "login.html";
+  }
+</script>
+
+<body>
+
+<nav class="navbar">
+  <span class="logo">SLTC PeerConnect+</span>
+
+  <div class="nav-actions">
+    <div class="notification">
+      🔔
+      <span class="badge" id="notifCount">2</span>
+
+      <div class="notif-dropdown" id="notifBox">
+        <p>📅 Peer session at 7:00 PM</p>
+        <p>🎓 Senior available for DBMS</p>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+</nav>
+
+
+<div class="page">
+    <div class="page discussion-layout">
+        <!-- VIDEO / MAIN AREA -->
+         <div class="video-section">
+            <div class="video-box">Video Area</div>
+        </div>
+        
+        <!-- CHAT -->
+         <div class="chat-section">
+            <h3>💬 Chat</h3>
+            <div class="chat-box"></div>
+            <input type="text" placeholder="Type your message..." />
+        </div>
+    </div>
+    
+    <!-- WHITEBOARD -->
+    <div class="page whiteboard-section">
+        <h3>🧠 Whiteboard</h3>
+        <canvas id="whiteboard"></canvas>
+    </div>
+
+<script src="js/main.js"></script>
+
+</div>
+
+
+</body>
+</html>

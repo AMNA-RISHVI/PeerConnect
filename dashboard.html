@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Role protection: only students
+    if (localStorage.getItem("userRole") !== "student") {
+      window.location.href = "login.html";
+    }
+  </script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <span class="logo">SLTC PeerConnect+</span>
+
+  <div class="nav-actions">
+    <div class="notification">
+      🔔
+      <span class="badge" id="notifCount">2</span>
+
+      <div class="notif-dropdown" id="notifBox">
+        <p>📅 Peer session at 7:00 PM</p>
+        <p>🎓 Senior available for DBMS</p>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="page dashboard">
+  <h2 class="center">👤 Student Dashboard</h2>
+
+  <button class="btn primary" onclick="joinDiscussion()">Join Peer Discussion</button>
+  
+  <div class="dashboard-cards">
+    <div class="card" onclick="goAskSeniors()">❓ Ask Seniors</div>
+    <div class="card" onclick="goSessions()">📅 Upcoming Sessions</div>
+    <div class="card" onclick="goClearedDoubts()">✅ Cleared Doubts</div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

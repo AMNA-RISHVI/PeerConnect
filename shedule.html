@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Schedule</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<script>
+  // role protection: only first-year students
+  if (localStorage.getItem("userRole") !== "student") {
+    window.location.href = "login.html";
+  }
+</script>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <span class="logo">SLTC PeerConnect+</span>
+
+  <div class="nav-actions">
+    <div class="notification">
+      🔔
+      <span class="badge" id="notifCount">2</span>
+
+      <div class="notif-dropdown" id="notifBox">
+        <p>📅 Peer session at 7:00 PM</p>
+        <p>🎓 Senior available for DBMS</p>
+      </div>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="page">
+  <h2 class="center">📅 Upcoming Sessions</h2>
+
+  <table class="schedule-table">
+    <tr>
+      <th>Topic</th>
+      <th>Day</th>
+      <th>Time</th>
+    </tr>
+    <tr>
+      <td>Peer Discussion</td>
+      <td>Saturday</td>
+      <td>7:00 PM</td>
+    </tr>
+    <tr>
+      <td>Senior Session</td>
+      <td>Sunday</td>
+      <td>8:00 PM</td>
+    </tr>
+  </table>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
